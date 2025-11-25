@@ -1,6 +1,6 @@
 # LLM-Enhanced Evolutionary Algorithm for NAS-Bench-101
 
-This project implements an evolutionary algorithm enhanced with LLM predictions for neural architecture search on NAS-Bench-101.
+This project implements an evolutionary algorithm enhanced with LLM predictions for neural architecture search on NAS-Bench-101. **The complete code will be made public once the paper is accepted.**
 
 ## Overview
 
